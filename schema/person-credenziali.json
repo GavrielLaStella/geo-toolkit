@@ -1,0 +1,77 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://example.com/#website",
+      "url": "https://example.com/",
+      "name": "Nome Cognome",
+      "inLanguage": "it-IT",
+      "publisher": { "@id": "https://example.com/#person" }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://example.com/#person",
+      "name": "Nome Cognome",
+      "jobTitle": "Ruolo",
+      "description": "Una o due frasi in terza persona: chi è, cosa fa, dove.",
+      "url": "https://example.com/",
+      "image": {
+        "@type": "ImageObject",
+        "contentUrl": "https://example.com/wp-content/uploads/ritratto-600.jpg",
+        "width": 600,
+        "height": 600
+      },
+      "mainEntityOfPage": "https://example.com/chi-sono/",
+      "subjectOf": [
+        { "@type": "AboutPage", "@id": "https://example.com/chi-sono/#aboutpage" },
+        { "@type": "ProfilePage", "@id": "https://example.com/author/nome-cognome/#profilepage" }
+      ],
+      "sameAs": [
+        "https://www.linkedin.com/in/nome-cognome/",
+        "https://www.crunchbase.com/person/nome-cognome",
+        "https://github.com/nome-cognome"
+      ],
+      "alumniOf": [
+        {
+          "@type": "CollegeOrUniversity",
+          "name": "Università degli Studi di Roma La Sapienza",
+          "url": "https://www.uniroma1.it/",
+          "sameAs": "https://it.wikipedia.org/wiki/Sapienza_-_Universit%C3%A0_di_Roma"
+        }
+      ],
+      "knowsAbout": [
+        "Search engine optimization",
+        "Answer engine optimization",
+        "Generative engine optimization",
+        "Intelligenza artificiale applicata al marketing"
+      ],
+      "hasCredential": [
+        {
+          "@type": "EducationalOccupationalCredential",
+          "credentialCategory": "degree",
+          "name": "Laurea magistrale in ...",
+          "recognizedBy": { "@type": "CollegeOrUniversity", "name": "...", "url": "https://..." },
+          "dateCreated": "2016"
+        },
+        {
+          "@type": "EducationalOccupationalCredential",
+          "credentialCategory": "certification",
+          "name": "Google Analytics Certification",
+          "recognizedBy": { "@type": "Organization", "name": "Google", "url": "https://skillshop.withgoogle.com/" },
+          "url": "https://skillshop.credential.net/UUID-DELLA-CERTIFICAZIONE",
+          "dateCreated": "2026-02-04",
+          "expires": "2027-02-04"
+        },
+        {
+          "@type": "EducationalOccupationalCredential",
+          "credentialCategory": "certification",
+          "name": "Nome esatto come appare nella pagina di verifica",
+          "recognizedBy": { "@type": "Organization", "name": "Anthropic", "url": "https://www.anthropic.com/" },
+          "url": "https://academy.claude.com/verify/ID",
+          "dateCreated": "2026-09-27"
+        }
+      ]
+    }
+  ]
+}

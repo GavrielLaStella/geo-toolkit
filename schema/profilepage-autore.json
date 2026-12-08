@@ -1,0 +1,24 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "ProfilePage",
+      "@id": "https://example.com/author/nome-cognome/#profilepage",
+      "url": "https://example.com/author/nome-cognome/",
+      "name": "Nome Cognome, autore",
+      "inLanguage": "it-IT",
+      "dateCreated": "2026-09-01",
+      "dateModified": "2026-09-29",
+      "mainEntity": { "@id": "https://example.com/#person" },
+      "isPartOf": { "@id": "https://example.com/#website" }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://example.com/author/nome-cognome/#breadcrumb",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://example.com/" },
+        { "@type": "ListItem", "position": 2, "name": "Nome Cognome" }
+      ]
+    }
+  ]
+}

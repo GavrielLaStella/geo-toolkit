@@ -1,0 +1,33 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "CollectionPage",
+      "@id": "https://example.com/insights/seo/#collection",
+      "url": "https://example.com/insights/seo/",
+      "name": "SEO, AEO e GEO: analisi e guide",
+      "description": "Una frase su cosa raccoglie l'hub e per chi.",
+      "inLanguage": "it-IT",
+      "about": { "@type": "Thing", "name": "Search engine optimization", "sameAs": "https://www.wikidata.org/wiki/Q180711" },
+      "isPartOf": { "@id": "https://example.com/#website" },
+      "mainEntity": {
+        "@type": "ItemList",
+        "itemListOrder": "https://schema.org/ItemListOrderDescending",
+        "numberOfItems": 2,
+        "itemListElement": [
+          { "@type": "ListItem", "position": 1, "url": "https://example.com/2026/09/28/articolo-uno/", "name": "Titolo articolo uno" },
+          { "@type": "ListItem", "position": 2, "url": "https://example.com/2026/09/25/articolo-due/", "name": "Titolo articolo due" }
+        ]
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://example.com/insights/seo/#breadcrumb",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://example.com/" },
+        { "@type": "ListItem", "position": 2, "name": "Insights", "item": "https://example.com/insights/" },
+        { "@type": "ListItem", "position": 3, "name": "SEO, AEO e GEO" }
+      ]
+    }
+  ]
+}
