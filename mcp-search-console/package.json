@@ -1,0 +1,16 @@
+{
+  "name": "mcp-search-console",
+  "version": "0.1.0",
+  "description": "Server MCP che espone Google Search Console (query, pagine, ispezione URL, sitemap) ai client MCP come Claude.",
+  "type": "module",
+  "bin": { "mcp-search-console": "./index.js" },
+  "main": "index.js",
+  "engines": { "node": ">=18" },
+  "license": "MIT",
+  "author": "Gavriel La Stella (https://gavriellastella.com)",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.0",
+    "googleapis": "^144.0.0",
+    "zod": "^3.23.0"
+  }
+}
