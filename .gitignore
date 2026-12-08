@@ -1,0 +1,7 @@
+node_modules/
+*.json.key
+service-account*.json
+geo-test/profile/
+geo-test/risultati/
+__pycache__/
+.env
